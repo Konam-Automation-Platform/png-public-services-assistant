@@ -18,6 +18,10 @@ The project-owner-approved **Simplified Hybrid RAG Architecture and Delivery Pla
 
 New implementation proposals must follow v1.1, the source policy, and the active GitHub batch issues. Historical v1.0 work remains useful where compatible and is not to be deleted merely because the architecture evolved.
 
+## Governance
+
+This repository follows the inherited KONAM and KAP policies. See [Project Governance](docs/governance/PROJECT_GOVERNANCE.md) and [Inherited Policies](docs/governance/INHERITED_POLICIES.md). These documents do not change the approved technical baseline or authorize production releases.
+
 ## Engineering delivery standard
 
 The owner-adopted [Joshua AI Software Delivery System (JASDS) v1.0](docs/engineering/AI_ASSISTED_CONTINUOUS_DELIVERY.md) defines the portfolio delivery standard being piloted in this repository. It governs workflow and quality practices; it does not override the RAG architecture or project-owner approval gates.
