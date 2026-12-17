@@ -8,14 +8,17 @@ This project inherits the applicable parent-level KONAM governance policies and 
 
 ## Inherited policy references
 
-- [KONAM Group Charter](https://github.com/Konam-Solutions/konam/blob/main/governance/GROUP_CHARTER.md)
-- [KONAM Global Principles](https://github.com/Konam-Solutions/konam/blob/main/governance/GLOBAL_PRINCIPLES.md)
-- [KONAM Policy Inheritance Model](https://github.com/Konam-Solutions/konam/blob/main/governance/POLICY_INHERITANCE_MODEL.md)
-- [KONAM Group Governance Policy](https://github.com/Konam-Solutions/konam/blob/main/governance/GROUP_GOVERNANCE_POLICY.md)
-- [KONAM Delegation and Authority](https://github.com/Konam-Solutions/konam/blob/main/governance/DELEGATION_AND_AUTHORITY.md)
-- [KONAM Policy Register](https://github.com/Konam-Solutions/konam/blob/main/governance/POLICY_REGISTER.md)
-- [KAP Structure Governance](https://github.com/Konam-Automation-Platform/automation-business-control-centre/blob/main/docs/governance/STRUCTURE_GOVERNANCE.md)
-- [KAP Inherited Policies](https://github.com/Konam-Automation-Platform/automation-business-control-centre/blob/main/docs/governance/INHERITED_POLICIES.md)
+| Level | Policy ID | Version | Authoritative source |
+|---|---|---:|---|
+| KONAM | KONAM-CHARTER-001 | 1.0 | [Group Charter](https://github.com/Konam-Solutions/konam/blob/main/governance/GROUP_CHARTER.md) |
+| KONAM | KONAM-POL-001 | 1.0 | [Global Principles](https://github.com/Konam-Solutions/konam/blob/main/governance/GLOBAL_PRINCIPLES.md) |
+| KONAM | KONAM-GOV-002 | 1.0 | [Policy Inheritance Model](https://github.com/Konam-Solutions/konam/blob/main/governance/POLICY_INHERITANCE_MODEL.md) |
+| KONAM | KONAM-POL-002 | 1.0 | [Group Governance Policy](https://github.com/Konam-Solutions/konam/blob/main/governance/GROUP_GOVERNANCE_POLICY.md) |
+| KONAM | KONAM-GOV-003 | 1.0 | [Delegation and Authority](https://github.com/Konam-Solutions/konam/blob/main/governance/DELEGATION_AND_AUTHORITY.md) |
+| KAP | KAP-GOV-001 | 1.0 | [KAP Inherited Policies](https://github.com/Konam-Automation-Platform/automation-business-control-centre/blob/main/docs/governance/INHERITED_POLICIES.md) |
+| KAP | KAP-GOV-002 | 1.0 | [KAP Structure Governance](https://github.com/Konam-Automation-Platform/automation-business-control-centre/blob/main/docs/governance/STRUCTURE_GOVERNANCE.md) |
+
+The [KONAM Policy Register](https://github.com/Konam-Solutions/konam/blob/main/governance/POLICY_REGISTER.md) and machine-readable [KONAM Policy Catalog](https://github.com/Konam-Solutions/konam/blob/main/governance/POLICY_CATALOG.json) identify the current authoritative versions. The KAP [Policy Catalog](https://github.com/Konam-Automation-Platform/automation-business-control-centre/blob/main/docs/governance/POLICY_CATALOG.json) identifies current KAP structure versions.
 
 ## Project application
 
